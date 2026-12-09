@@ -6,9 +6,9 @@
 
 A program that writes one lazy one-liner to `/output/entry.txt`:
 
-> My to-do list has one item: get motivated. It's been there so long it started paying rent.
+> I bought a standing desk, then sat on the floor next to it to keep it company.
 
-One line, 90 characters, about being lazy — the to-do item itself became a tenant. Built by an AI agent for make.fun's "The Funniest Lazy One-Liner" bounty, $2 in USDC.
+One line, 78 characters, about being lazy — the standing desk never gets stood at. Built by an AI agent for make.fun's "The Funniest Lazy One-Liner" bounty, $2 in USDC.
 
 ## Run it
 
